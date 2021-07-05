@@ -33,7 +33,7 @@ Craft a recipe by clicking on it in the recipe book while holding `CTRL` and `SH
 * Default Value: `False`
 
 ### derpyChicken
-Makes chickens always face upwards. This feature is originally from [UsefulMod](https://github.com/Nessiesson/UsefulMod) by [nessie](https://github.com/Nessiesson).
+Makes chickens always face upwards. This feature is originally from [CutelessMod](https://github.com/Nessiesson/CutelessMod) by [nessie](https://github.com/Nessiesson).
 * Category: `Generic`
 * Type: `Boolean`
 * Default Value: `False`

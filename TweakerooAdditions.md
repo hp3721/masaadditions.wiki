@@ -52,6 +52,24 @@ If enabled, then hand restocking is attempted every tick, whereas normally it on
 * Type: `Boolean`
 * Default Value: `False`
 
+### gridRestrictX
+If enabled, then grid restriction will work along the X axis.
+* Category: `Generic`
+* Type: `Boolean`
+* Default Value: `True`
+
+### gridRestrictY
+If enabled, then grid restriction will work along the Y axis.
+* Category: `Generic`
+* Type: `Boolean`
+* Default Value: `True`
+
+### gridRestrictZ
+If enabled, then grid restriction will work along the Z axis.
+* Category: `Generic`
+* Type: `Boolean`
+* Default Value: `True`
+
 ### scoreboardSidebarMaxLength
 This controls the maximum length of the scoreboard sidebar. The default length in vanilla is 15.
 * Category: `Generic`
@@ -197,8 +215,22 @@ Disables rendering of scoreboard sidebar.
 * Default Value: `False`
 * Default Hotkey: `None`
 
+### disableSleepingNotification
+Prevents the sleeping status from being displayed in the action bar.
+* Category: `Disable`
+* Type: `Boolean`
+* Default Value: `False`
+* Default Hotkey: `None`
+
 ### disableSlimeBlockBouncing
 Prevents player from bouncing on slime blocks.
+* Category: `Disable`
+* Type: `Boolean`
+* Default Value: `False`
+* Default Hotkey: `None`
+
+### disableSnowLayerStacking
+Prevents player from placing multiple snow layers in a block.
 * Category: `Disable`
 * Type: `Boolean`
 * Default Value: `False`
@@ -209,6 +241,13 @@ Prevents player from sprinting while underwater with `disableSwimming`. Note: Sp
 * Category: `Disable`
 * Type: `Boolean`
 * Default Value: `true`
+* Default Hotkey: `None`
+
+### disableStuckArrowsRendering
+Disables rendering of stuck arrows.
+* Category: `Disable`
+* Type: `Boolean`
+* Default Value: `False`
 * Default Hotkey: `None`
 
 ### disableSwimming
@@ -260,8 +299,29 @@ Allows the player to control Llamas while riding them. Ported from [1.12 Tweaker
 * Default Value: `False`
 * Default Hotkey: `None`
 
+### tweakMovementHold
+Emulates holding down the movement keys that were currently pressed when the tweak is enabled.
+* Category: `FeatureToggle`
+* Type: `Boolean`
+* Default Value: `False`
+* Default Hotkey: `None`
+
+### tweakNameTagPiglins
+Only allows player to use name tags on adult piglins holding swords.
+* Category: `FeatureToggle`
+* Type: `Boolean`
+* Default Value: `False`
+* Default Hotkey: `None`
+
 ### tweakOneHitKill
 Enables one hit killing attacked living entities if player is in creative. Requires operator permission to use the /kill command.
+* Category: `FeatureToggle`
+* Type: `Boolean`
+* Default Value: `False`
+* Default Hotkey: `None`
+
+### tweakOverrideSkyTime
+Overrides the day time used for rendering the sky. Inspired by `tweakDayCycleOverride` in [Tweakfork](https://github.com/Andrews54757/tweakfork) by [Andrews54757](https://github.com/Andrews54757). Unlike `tweakDayCycleOverride`, this tweak allows you to see the actual time through mods such as MiniHUD or by using the Clock item.
 * Category: `FeatureToggle`
 * Type: `Boolean`
 * Default Value: `False`
@@ -297,13 +357,6 @@ Makes leaves more colorful. This feature is originally from [UsefulMod](https://
 
 ### tweakRespawnOnDeath
 Enables automatic respawning on death. This feature is originally from [UsefulMod](https://github.com/Nessiesson/UsefulMod) by [nessie](https://github.com/Nessiesson).
-* Category: `FeatureToggle`
-* Type: `Boolean`
-* Default Value: `False`
-* Default Hotkey: `None`
-
-### tweakOverrideSkyTime
-Overrides the day time used for rendering the sky. Inspired by `tweakDayCycleOverride` in [Tweakfork](https://github.com/Andrews54757/tweakfork) by [Andrews54757](https://github.com/Andrews54757). Unlike `tweakDayCycleOverride`, this tweak allows you to see the actual time through mods such as MiniHUD or by using the Clock item.
 * Category: `FeatureToggle`
 * Type: `Boolean`
 * Default Value: `False`

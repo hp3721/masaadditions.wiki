@@ -1,4 +1,4 @@
-# MiniHUDAdditions
+# MiniHUDAdditions (1.16-1.17)
 ## **Warning: This mod will modify your MiniHUD configuration file. It is recommended to create a backup of your configuration file before using.**
 
 ## Configuration Options
